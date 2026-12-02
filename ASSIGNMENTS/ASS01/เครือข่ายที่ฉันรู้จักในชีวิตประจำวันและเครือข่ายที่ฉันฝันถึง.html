@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3efe4;--ink:#1a1814;--quiet:#5c564c;--faint:#8a8174;--line:#ddd4c4;--signal:#8f3d2b;--moss:#24372c;--sel:#e7cfc6;color-scheme:light;
+--serif:"Noto Serif Thai","Iowan Old Style",Palatino,serif;--sans:Sarabun,"Noto Sans Thai",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#171612;--ink:#ece6d8;--quiet:#b3ab9b;--faint:#857d6e;--line:#34312a;--signal:#e0866f;--moss:#9fc4ab;--sel:#4a2f27;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#171612;--ink:#ece6d8;--quiet:#b3ab9b;--faint:#857d6e;--line:#34312a;--signal:#e0866f;--moss:#9fc4ab;--sel:#4a2f27;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;background:var(--paper)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);-webkit-font-smoothing:antialiased}
+::selection{background:var(--sel)}
+header{max-width:72rem;margin:0 auto;padding:3rem 1.25rem 0}
+.kick{font:500 .8rem var(--sans);letter-spacing:.14em;color:var(--quiet)}
+h1{font-weight:600;font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.3;margin-top:.8rem;max-width:44rem;text-wrap:balance}
+.en{font:400 .9rem var(--sans);color:var(--faint);margin-top:.6rem}
+.rule{border-top:1px solid var(--signal);width:3.5rem;margin-top:1.4rem}
+.wrap{max-width:72rem;margin:0 auto;padding:2rem 1.25rem 6rem;display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:64rem){.wrap{grid-template-columns:4.5rem minmax(0,40rem) 17rem;gap:2rem;padding:3rem 2.5rem 6rem}header{padding:4rem 2.5rem 0}}
+nav.side{display:none}
+@media(min-width:64rem){nav.side{display:block}nav.side ol{position:sticky;top:2.5rem;list-style:none;padding:0;display:flex;flex-direction:column;gap:.75rem}}
+nav a{display:flex;gap:.5rem;align-items:baseline;font:400 .9rem var(--sans);color:var(--faint);text-decoration:none;transition:color .2s}
+nav a:hover{color:var(--ink)}nav a.on{color:var(--signal)}nav a b{font:500 1rem var(--serif);width:1.2rem}
+.chips{display:flex;gap:.5rem;overflow-x:auto;margin-bottom:1.25rem}
+@media(min-width:64rem){.chips{display:none}}
+.chips a{flex:none;border:1px solid var(--line);padding:.45rem .75rem;color:var(--quiet);font:400 .85rem var(--sans);text-decoration:none}
+.chips a.on{border-color:var(--signal);color:var(--signal)}
+section{scroll-margin-top:9rem}section+section{margin-top:2rem}
+h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+p{font-size:clamp(1.08rem,2.2vw,1.25rem);line-height:1.85;text-wrap:pretty}
+aside{order:-1}@media(min-width:64rem){aside{order:0}}
+.panel{position:sticky;top:calc(.75rem + env(safe-area-inset-top,0px));z-index:5;background:var(--paper);border:1px solid var(--line);padding:.8rem 1rem}
+@media(min-width:64rem){.panel{top:2.5rem;padding:1rem}}
+.panel small{font:400 .72rem var(--sans);letter-spacing:.14em;color:var(--faint)}
+.panel ol{list-style:none;padding:0;margin-top:.5rem;display:flex;gap:.75rem;flex-wrap:wrap}
+@media(min-width:64rem){.panel ol{flex-direction:column;gap:0;margin-top:.75rem}}
+.panel li{display:flex;justify-content:space-between;gap:.75rem;font:400 .9rem var(--sans);color:var(--faint);padding:.2rem 0}
+@media(min-width:64rem){.panel li{border-top:1px solid var(--line);padding:.5rem 0}}
+.panel li i{display:inline-block;width:6px;height:6px;background:var(--line);margin-right:.5rem;vertical-align:middle}
+.panel li span.d{display:none;color:var(--faint)}@media(min-width:64rem){.panel li span.d{display:inline}}
+.panel li.on{color:var(--moss)}.panel li.on i{background:var(--moss)}
+.trace{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--line);font:400 .9rem/1.6 var(--sans);color:var(--moss);min-height:3.4rem;transition:opacity .18s}
+.foot{max-width:72rem;margin:0 auto;padding:0 1.25rem 3rem;font:400 .85rem var(--sans);color:var(--faint)}
+.foot a{color:var(--signal)}
+@media(min-width:64rem){.foot{padding:0 2.5rem 3rem 8.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trace,nav a{transition:none}}
+</style></head><body>
+<header><div class="kick">CP352005 · ASS01 · เรียงความส่วนบุคคล</div><h1>เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง</h1><div class="en">Networks that I Know in My Daily Life and My Dream Network</div><div class="rule"></div></header>
+<div class="wrap">
+<nav class="side" aria-label="ช่วงของเรียงความ"><ol><li><a href="#morning" data-n="morning"><b>๑</b><span>เช้า</span></a></li><li><a href="#link" data-n="link"><b>๒</b><span>ลิงก์</span></a></li><li><a href="#ip" data-n="ip"><b>๓</b><span>ไอพี</span></a></li><li><a href="#tcp" data-n="tcp"><b>๔</b><span>การจับมือ</span></a></li><li><a href="#name" data-n="name"><b>๕</b><span>ชื่อ</span></a></li><li><a href="#fault" data-n="fault"><b>๖</b><span>รอยรั่ว</span></a></li><li><a href="#dream" data-n="dream"><b>๗</b><span>สิ่งที่ฝัน</span></a></li></ol></nav>
+<article><div class="chips"><a href="#morning" data-n="morning">๑ เช้า</a><a href="#link" data-n="link">๒ ลิงก์</a><a href="#ip" data-n="ip">๓ ไอพี</a><a href="#tcp" data-n="tcp">๔ การจับมือ</a><a href="#name" data-n="name">๕ ชื่อ</a><a href="#fault" data-n="fault">๖ รอยรั่ว</a><a href="#dream" data-n="dream">๗ สิ่งที่ฝัน</a></div>
+<section id="morning"><h2>เช้า</h2><p>เช้านี้ฉันเปิดแผนที่ก่อนออกจากห้อง ข้อความของเพื่อนเด้งมาก่อนที่ประตูจะปิด และระหว่างเดินลงบันไดเสียงคุยก็ยังไม่วาง ทั้งสามอย่างไม่ได้ถูกเก็บไว้ในเครื่องเดียวกัน มันคนละเรื่อง คนละความเร่งรีบ และตกลงกันด้วยภาษาที่เครื่องสองฝั่งต้องเข้าใจตรงกันโดยไม่มีใครนั่งแปลให้ อินเทอร์เน็ตในชีวิตฉันจึงไม่ใช่ไอคอนบนหน้าจอ และไม่ใช่ชื่อไวไฟที่แปะอยู่ข้างเครื่องกดน้ำ มันคือข้อตกลงว่าข้อมูลซึ่งถูกหั่นเป็นชิ้นเล็กจะยังหาทางถึงกันได้ แม้เส้นทางจะเปลี่ยนไประหว่างที่ฉันเดิน</p></section>
+<section id="link"><h2>ลิงก์</h2><p>ข้อตกลงนั้นคือชุดโปรโตคอลทีซีพี/ไอพี ฉันไม่มองมันเป็นคำย่อคำเดียว แต่มองเป็นชั้นงานที่ตั้งใจไม่รับผิดชอบแทนกัน ชั้นที่มือฉันสัมผัสคือลิงก์ โทรศัพท์พูดกับเราเตอร์ผ่านไวไฟ คลื่นก้อนเดียวกันถูกใช้ร่วมกันทั้งชั้น เครื่องจะฟังก่อนส่งเพื่อเลี่ยงการชน แต่เมื่อหลายเครื่องแย่งช่องเดียวกัน เฟรมก็เสียหรือต้องถอยรอ ลิงก์รับปากได้เพียงในระยะที่คลื่นไปถึง ไม่ได้รับปากว่าของจะข้ามเมือง และพอฉันเดินพ้นระยะไวไฟของหอ โทรศัพท์กระโดดไปเครือข่ายมือถือ ที่อยู่เปลี่ยน การเชื่อมต่อเดิมจึงหลุด ทั้งที่บนจอเหมือนมีแค่จังหวะโหลดใหม่ครึ่งวินาที สิ่งที่รอดไม่ใช่สัญญาเก่า แต่เป็นแอปพลิเคชันที่ยอมเริ่มสัญญาใหม่โดยไม่ถามฉัน ชั้นบนจึงไม่ต้องถูกเขียนใหม่ทุกครั้งที่ลิงก์เปลี่ยน นี่คือเหตุผลที่แผนที่ยังเป็นแผนที่ ไม่ว่าใต้เท้ามันจะเป็นคลื่นหรือสาย</p></section>
+<section id="ip"><h2>ไอพี</h2><p>ชั้นอินเทอร์เน็ตทำคนละเรื่อง ไอพีไม่สนว่าข้างในแพ็กเก็ตคือพิกัด เป็นถ้อยคำ หรือเป็นเสียงที่กำลังขาด มันสนแค่ว่าชิ้นนี้มาจากที่อยู่ใดและควรไปที่อยู่ใด เราเตอร์ตามทางอ่านส่วนหัวแล้วส่งต่อ ถ้าลิงก์ข้างหน้าตัน แพ็กเก็ตอาจถูกทิ้งทั้งก้อนโดยไม่มีใบตอบรับ เพราะไอพีเป็นบริการแบบสุดความสามารถ ไม่การันตีว่าของจะถึง ไม่การันตีลำดับ และไม่การันตีว่าจะถึงเพียงครั้งเดียว ความสมบูรณ์ที่ฉันเห็นบนจอจึงไม่ได้อาศัยอยู่ในชั้นนี้</p></section>
+<section id="tcp"><h2>การจับมือ</h2><p>หน้าที่ทำให้ของถึงครบและเรียงลำดับถูกยกให้ทีซีพี ก่อนหน้าเว็บจะปรากฏ มีการจับมือสามขั้น เครื่องฉันส่งสัญญาณขอเริ่ม อีกฝั่งตอบรับพร้อมขอเริ่มกลับ แล้วฉันยืนยันอีกครั้งหนึ่ง จากนั้นทุกช่วงข้อมูลมีเลขลำดับ หากชิ้นหนึ่งหาย ฝั่งรับจะไม่แกล้งว่าความหมายครบแล้ว มันเรียกให้ส่งซ้ำ ทีซีพียอมช้าเพื่อแลกกับความครบ จึงเหมาะกับหน้าเว็บที่ขาดบรรทัดไม่ได้ และกับอีเมลทั้งฉบับที่เดินทางออกด้วยเอสเอ็มทีพี แล้วไปรอเปิดบนอีกเครื่องด้วยไอแมป ส่วนเสียงคุยที่ต้องสด ทนจังหวะแบบนี้ไม่ไหว แพ็กเก็ตที่มาถึงช้ากว่าคำพูดมีค่าน้อยกว่าแพ็กเก็ตถัดไป ยูดีพีจึงไม่จับมือและไม่ส่งซ้ำ มันปล่อยให้แอปพลิเคชันตัดสินเองว่าจะรอหรือจะทิ้งความสูญเสียนั้น</p></section>
+<section id="name"><h2>ชื่อ</h2><p>จะจับมือกับใครได้ ต้องรู้เสียก่อนว่าใครอยู่ที่หมายเลขใด ชื่อที่ฉันพิมพ์ไม่ใช่ที่อยู่ ดีเอ็นเอสเป็นสมุดที่แปลชื่อเป็นหมายเลขไอพี ถ้าสมุดเล่มนี้ถูกชี้ผิด การเดินทางที่เหลืออาจไร้ที่ติทั้งเส้น แล้วไปจบที่คนละปลายทางตั้งแต่แรก เมื่อรู้ที่อยู่แล้ว ทีแอลเอสจึงห่อเนื้อความ เพื่อไม่ให้รหัสผ่านเดินเป็นตัวอักษรโล่งผ่านเราเตอร์ที่ฉันไม่รู้จักเจ้าของ เอชทีทีพีเป็นถ้อยคำของคำขอที่วางอยู่บนทั้งหมดนั้น มาตรฐานเหล่านี้ไม่ได้ทำงานพร้อมกันแบบกองสุม แต่มอบงานเป็นชั้น แอปพลิเคชันอยู่บนทีซีพี ทีซีพีอยู่บนไอพี ไอพีอยู่บนคลื่นหรือสายที่ขาดได้เสมอ</p></section>
+<section id="fault"><h2>รอยรั่ว</h2><p>เพราะแต่ละชั้นรับปากคนละอย่าง ปัญหาที่ฉันเจอจึงไม่ใช่คำว่าเน็ตช้าที่ลอยอยู่กลางอากาศ บางเช้าเสียงเพื่อนกระตุก เพราะแพ็กเก็ตถูกทิ้งบนลิงก์ที่คนทั้งชั้นแย่งกัน และชิ้นที่มาสายก็ไม่มีเหตุผลพอจะรอ บางครั้งฉันเปิดเว็บออกไปได้ แต่ไม่มีใครเริ่มต้นหาฉันเจอโดยตรง เพราะที่อยู่ในโทรศัพท์เป็นที่อยู่ส่วนตัว ซ่อนหลังการแปลที่อยู่ของเราเตอร์ตัวเดียว ข้อสมมติเดิมที่ว่าเครื่องใดก็ไปถึงเครื่องใด จึงไม่จริงในห้องฉันอีกต่อไป แม้ทีแอลเอสจะปิดเนื้อหาไว้ คนที่มองเห็นทราฟฟิกยังพอรู้ว่าฉันถามชื่อใด จากที่ใด ในเวลาใด ความลับของข้อความไม่ใช่ความลับของการมีอยู่ และความเร็วของแกนกลางเครือข่ายก็ไม่ได้แปลว่าช่วงสุดท้ายถึงซอยหรือถึงหอพักถูกออกแบบมาด้วยความเสมอภาคเดียวกัน</p></section>
+<section id="dream"><h2>สิ่งที่ฝัน</h2><p>เครือข่ายที่ฉันฝันถึงจึงไม่ใช่ของที่เร็วขึ้นเป็นตัวเลขกลม ๆ ฉันอยากอยู่บนเครือข่ายที่รับปากเท่าที่มันทำได้ และทำได้ตามที่มันรับปาก ชั้นขนส่งควรแยกออกว่าชิ้นนี้เป็นเสียงที่สายแล้วทิ้งได้ หรือเป็นไฟล์ที่ห้ามขาด โดยไม่บังคับให้ทุกแอปพลิเคชันไปประดิษฐ์ระบบส่งซ้ำของตัวเองซ้ำอีกชั้นหนึ่ง เมล็ดของเรื่องนี้งอกอยู่แล้วบ้าง เช่น ควิกที่ผูกการขนส่งเข้ากับการเข้ารหัส และไม่ให้สตรีมหนึ่งที่สะดุดไปขวางสตรีมอื่น แต่ยังไม่กลายเป็นข้อตกลงร่วมของทุกการส่ง ฉันอยากให้ชื่อถูกยืนยันคู่กับปลายทางตั้งแต่ต้น เพื่อไม่ให้เส้นทางที่ถูกต้องไปจบที่คนปลอม และอยากให้ที่อยู่เลิกสวมรอยเป็นตัวตน การที่เครื่องฉันถูกซ่อนหลังเราเตอร์ ไม่ควรหมายความว่าฉันหมดสิทธิ์เป็นปลายทางในวันที่ฉันต้องการให้ใครคนหนึ่งหาฉันเจอ ช่วงทางสุดท้ายควรแน่นพอ ๆ กับแกนกลาง และเครือข่ายควรจำเพียงเท่าที่จำเป็นต่อการส่ง แล้วลืมสิ่งที่ไม่ได้ถูกขอให้จำ อินเทอร์เน็ตที่ฉันรู้จักพาข้อมูลไปถึงได้เก่งมาก สิ่งที่มันยังไม่เก่ง คือการไม่เก็บร่องรอยของคนที่ข้อมูลนั้นเป็นของ</p></section></article>
+<aside><div class="panel"><small>ชั้นที่กำลังทำงาน</small><ol id="layers"><li data-l="application"><span><i></i>แอปพลิเคชัน</span><span class="d">ความหมาย</span></li><li data-l="transport"><span><i></i>ขนส่ง</span><span class="d">ครบหรือทัน</span></li><li data-l="internet"><span><i></i>อินเทอร์เน็ต</span><span class="d">ที่อยู่และทาง</span></li><li data-l="link"><span><i></i>ลิงก์</span><span class="d">คลื่นหรือสาย</span></li></ol><p class="trace" id="trace"></p></div></aside>
+</div>
+<div class="foot">CP352005 · ASS01</div>
+<script>
+var M=[{"id":"morning","layer":"application","trace":"แผนที่ ข้อความ และเสียง — สามสัญญาบนจอเดียว"},{"id":"link","layer":"link","trace":"ฟังก่อนส่งบนคลื่นร่วม พอที่อยู่เปลี่ยน สัญญาเก่าก็หลุด"},{"id":"ip","layer":"internet","trace":"เราเตอร์อ่านส่วนหัว แล้วส่งต่อ หรือทิ้งทั้งก้อนโดยไม่แจ้ง"},{"id":"tcp","layer":"transport","trace":"SYN แล้ว SYN-ACK แล้ว ACK — หรือยอมทิ้งชิ้นที่มาสาย"},{"id":"name","layer":"application","trace":"ดีเอ็นเอสแปลชื่อเป็นที่อยู่ ทีแอลเอสจึงห่อสิ่งที่อยู่ข้างใน"},{"id":"fault","layer":"fault","trace":"เนื้อหาถูกปิด แต่ร่องรอยของการถามยังเดินทางไปกับแพ็กเก็ต"},{"id":"dream","layer":"dream","trace":"รับปากเท่าที่ทำได้ จำเท่าที่จำเป็น แล้วลืมที่เหลือ"}];
+function set(id){var m=M.filter(function(x){return x.id===id})[0]||M[0];
+document.querySelectorAll('[data-l]').forEach(function(li){li.classList.toggle('on',li.dataset.l===m.layer)});
+document.querySelectorAll('[data-n]').forEach(function(a){a.classList.toggle('on',a.dataset.n===m.id)});
+document.getElementById('trace').textContent=m.trace}
+function onScroll(){var line=innerHeight*.32,cur=M[0].id;M.forEach(function(m){var n=document.getElementById(m.id);if(n&&n.getBoundingClientRect().top<=line)cur=m.id});set(cur)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script></body></html>
